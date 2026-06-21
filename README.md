@@ -1,5 +1,3 @@
-[README.md](https://github.com/user-attachments/files/29185548/README.md)
-
 # Hola, Soy ¡WyllfrantPS¡
 
 ## ¿Quién Soy?
@@ -12,7 +10,8 @@ Desarrollo y Automatización: Trabajo con herramientas esenciales del desarrollo
 
 Autonomía y Estructura: Tengo una mente lógica y estructurada. Me destaco por afrontar retos complejos —desde configuraciones de red difíciles hasta extensos talleres de lógica y estadística— con disciplina y un enfoque sumamente organizado.
 
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=WyllfrantPS&theme=dark&hide_border=&locale=es&short_numbers=&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=WyllfrantPS&theme=dark&hide_border=&locale=es&short_numbers=&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-      stats)
+
 En los videojuegos encontré el espacio perfecto para complementar mi mente de programador. No juego solo por pasar el rato; juego para crear, experimentar y competir.
 
 Minecraft, mi juego favorito: Es mi juego preferido en todo el mundo por una razón muy simple: me permite crear todo lo que se me dé la gana. Esa libertad absoluta de construir desde cero sin límites conecta directamente con mi pasión por programar y dar vida a mis propias ideas.
