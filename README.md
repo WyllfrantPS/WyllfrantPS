@@ -10,7 +10,7 @@ Desarrollo y Automatización: Trabajo con herramientas esenciales del desarrollo
 
 Autonomía y Estructura: Tengo una mente lógica y estructurada. Me destaco por afrontar retos complejos —desde configuraciones de red difíciles hasta extensos talleres de lógica y estadística— con disciplina y un enfoque sumamente organizado.
 
-  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=WyllfrantPS&theme=dark&hide_border=&locale=es&short_numbers=&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-      stats)
+  [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=WyllfrantPS&theme=dark&hide_border=&locale=es&short_numbers=&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
 
 En los videojuegos encontré el espacio perfecto para complementar mi mente de programador. No juego solo por pasar el rato; juego para crear, experimentar y competir.
 
